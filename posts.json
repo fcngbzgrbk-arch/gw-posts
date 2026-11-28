@@ -795,7 +795,7 @@
   "modelo": "PARCELA × CONTA",
   "pauta": "Carrossel: R$ 12.816 por ano na mão da CPFL — kit 16 placas",
   "foto": "fotos/017.jpg",
-  "status": "aprovado",
+  "status": "publicado",
   "canais": "IG carrossel (create_carousel_post) + story (capa); FB 2 páginas com a capa (arte_feed.jpg)",
   "formato": "carrossel",
   "slides": [
@@ -805,7 +805,14 @@
    "posts/2026-11-28/slide04.jpg",
    "posts/2026-11-28/slide05.jpg"
   ],
-  "agendamento": "trig_016T8wmJdYzuwTAxDtzJmFfi"
+  "agendamento": "trig_016T8wmJdYzuwTAxDtzJmFfi",
+  "ids": {
+   "publicado_em": "2026-11-28 20:00",
+   "ig_media": "18040960436852477",
+   "ig_story": "18157257961527000",
+   "fb_110901733778456": "110901733778456_1831208985677381",
+   "fb_430641700123072": "430641700123072_122222371166482996"
+  }
  },
  {
   "data": "2026-11-29",
