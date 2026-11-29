@@ -1151,7 +1151,7 @@
   "drone": true,
   "tipo": "antes_sem_placas",
   "orientacao": "paisagem",
-  "status": "disponivel",
+  "status": "usada",
   "uso": null
  },
  {

@@ -820,9 +820,16 @@
   "modelo": "OBRA REAL",
   "pauta": "Casa nova já nasce gerando energia",
   "foto": "fotos/135.jpg",
-  "status": "aprovado",
+  "status": "publicado",
   "canais": "IG feed+story, FB 2 páginas via Windsor",
-  "agendamento": "trig_019FsVryWr6qtnWr3PJ12i6c"
+  "agendamento": "trig_019FsVryWr6qtnWr3PJ12i6c",
+  "ids": {
+   "publicado_em": "2026-11-29 20:00",
+   "ig_media": "18069833234627123",
+   "ig_story": "18457645510132409",
+   "fb_110901733778456": "110901733778456_1832596758871937",
+   "fb_430641700123072": "430641700123072_122222483144482996"
+  }
  },
  {
   "data": "2026-11-30",
