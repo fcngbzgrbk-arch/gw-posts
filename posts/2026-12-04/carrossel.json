@@ -1,0 +1,36 @@
+{
+ "capa": {
+  "foto": "fotos/021.jpg",
+  "selo": "COMO FUNCIONA",
+  "titulo": "Da foto da conta\n*ao telhado gerando*\nem 4 passos",
+  "sub": "Veja como é fazer a simulação gratuita com a GW. Arrasta.",
+  "layout": "topo",
+  "fy": 0.5
+ },
+ "slides": [
+  {
+   "num": "01",
+   "titulo": "Você manda\n*a foto da conta*",
+   "texto": "Pelo WhatsApp. Com o consumo em kWh dos últimos meses a gente já calcula o tamanho certo do sistema."
+  },
+  {
+   "num": "02",
+   "titulo": "A gente monta\n*a simulação*",
+   "texto": "Quantas placas, quanto gera, quanto vale a energia por mês e a parcela, a partir de 1,95% a.m., sem entrada*."
+  },
+  {
+   "num": "03",
+   "titulo": "Visita técnica\n*no seu telhado*",
+   "texto": "Conferimos estrutura, sombra e quadro elétrico antes de fechar. Sem surpresa depois."
+  },
+  {
+   "num": "04",
+   "titulo": "Instalação\n*e homologação*",
+   "texto": "A GW instala e cuida da papelada com a CPFL até o sistema começar a gerar crédito."
+  }
+ ],
+ "fim": {
+  "titulo": "Começa\n*pela foto*",
+  "texto": "Manda a foto da sua conta e receba a simulação gratuita."
+ }
+}

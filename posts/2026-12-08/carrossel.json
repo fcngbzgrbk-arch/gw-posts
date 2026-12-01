@@ -1,0 +1,36 @@
+{
+ "capa": {
+  "foto": "fotos/024.jpg",
+  "selo": "MITO OU VERDADE?",
+  "titulo": "4 coisas que\n*falam por aí*\nsobre energia solar",
+  "sub": "Separamos o que é mito e o que é verdade. Arrasta.",
+  "layout": "topo",
+  "fy": 0.5
+ },
+ "slides": [
+  {
+   "num": "01",
+   "titulo": "Granizo\n*quebra as placas?*",
+   "texto": "MITO. Placas certificadas passam por teste de impacto com granizo de 25 mm. Casos de quebra são raros."
+  },
+  {
+   "num": "02",
+   "titulo": "Precisa limpar\n*toda semana?*",
+   "texto": "MITO. A chuva já ajuda. Uma limpeza por ano, ou quando juntar sujeira, mantém a geração em dia."
+  },
+  {
+   "num": "03",
+   "titulo": "Deixa a casa\n*mais fresca?*",
+   "texto": "VERDADE. As placas fazem sombra no telhado e ajudam a reduzir o calor que chega ao forro."
+  },
+  {
+   "num": "04",
+   "titulo": "A conta\n*vem zerada?*",
+   "texto": "MITO. Sempre sobra a taxa mínima da CPFL. Por isso falamos em economia média de 80%."
+  }
+ ],
+ "fim": {
+  "titulo": "Ficou\n*alguma dúvida?*",
+  "texto": "Pergunta nos comentários ou chama a GW no WhatsApp."
+ }
+}
