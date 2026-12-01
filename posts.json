@@ -854,7 +854,7 @@
   "modelo": "JÁ TEM SOLAR?",
   "pauta": "Choveu forte? 3 coisas para conferir",
   "foto": "fotos/018.jpg",
-  "status": "aprovado",
+  "status": "publicado",
   "canais": "IG carrossel (create_carousel_post) + story (capa); FB 2 páginas com a capa (arte_feed.jpg)",
   "formato": "carrossel",
   "slides": [
@@ -864,7 +864,14 @@
    "posts/2026-12-01/slide04.jpg",
    "posts/2026-12-01/slide05.jpg"
   ],
-  "agendamento": "trig_01CddPBDGLB1CQ7ALM8eqYKa"
+  "agendamento": "trig_01CddPBDGLB1CQ7ALM8eqYKa",
+  "ids": {
+   "publicado_em": "2026-12-01 20:00",
+   "ig_media": "18000674949018962",
+   "ig_story": "18104057636532821",
+   "fb_110901733778456": "110901733778456_1835146275283652",
+   "fb_430641700123072": "430641700123072_122222742872482996"
+  }
  },
  {
   "data": "2026-12-02",
