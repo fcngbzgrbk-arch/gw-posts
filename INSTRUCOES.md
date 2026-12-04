@@ -110,3 +110,6 @@ Skill oficial da Anthropic, já disponível nas sessões do Claude e copiada em 
 
 ## Carrossel (25/11/2026)
 Posts com `"formato": "carrossel"` em posts.json: gerar com `python3 carrossel.py posts/DATA/carrossel.json posts/DATA` (capa no estilo arte.py + slides no mesmo molde + slide final com WhatsApp). Publicar no Instagram com `create_carousel_post` (image_urls = slides em ordem, raw.githubusercontent), story com arte_story.jpg (capa) e no Facebook só a capa (arte_feed.jpg) com a mesma legenda. Legendas sem "emoji como marcador" e sem travessão longo (regras anti-IA da skill social).
+
+## Modelo "foto em destaque" (pedido do Maicon em 04/12)
+Para fotos de obra que ele manda: `python3 tools/foto_destaque.py spec.json pasta` (foto clara em tela cheia, sem véu escuro, texto só numa faixa embaixo). `"modo":"mosaico"` com 3 fotos = 1 grande + 2 menores (a opção que ele escolheu na ampliação de 04/12). Spec: `fotos`, `modo`, `fy`, `selo`, `titulo` (linha com *...* em amarelo), `sub`. Ele NÃO gostou do véu escuro do arte.py em foto de obra: "quero a foto em evidência".

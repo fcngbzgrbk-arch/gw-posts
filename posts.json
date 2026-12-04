@@ -976,8 +976,15 @@
   "hora": "a definir",
   "modelo": "OBRA REAL",
   "pauta": "Ampliação 12 placas 710 W (fotos do Maicon 04/12)",
-  "foto": "fotos/137.jpg",
-  "status": "aguardando_aprovacao",
-  "canais": "FB 2 páginas (pedido do Maicon) + sugerido IG feed+story"
+  "foto": "fotos/137.jpg + 138 + 139 (mosaico, opção B)",
+  "status": "publicado",
+  "canais": "FB 2 páginas (pedido do Maicon) + sugerido IG feed+story",
+  "ids": {
+   "publicado_em": "2026-12-04 12:25",
+   "ig_media": "18086930693395447",
+   "ig_story": "17996770419067503",
+   "fb_110901733778456": "110901733778456_1838631018268511",
+   "fb_430641700123072": "430641700123072_122223253448482996"
+  }
  }
 ]
