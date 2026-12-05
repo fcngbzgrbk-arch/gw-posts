@@ -907,7 +907,7 @@
   "modelo": "COMO FUNCIONA",
   "pauta": "Carrossel: da foto da conta ao telhado gerando em 4 passos",
   "foto": "fotos/021.jpg",
-  "status": "aprovado",
+  "status": "publicado",
   "canais": "IG carrossel (create_carousel_post) + story (capa); FB 2 páginas com a capa (arte_feed.jpg)",
   "formato": "carrossel",
   "slides": [
@@ -919,7 +919,14 @@
    "posts/2026-12-05/slide06.jpg"
   ],
   "aprovado_em": "2026-12-05 (Maicon: \"aprovados pode postar\")",
-  "agendamento": "trig_01DvmmdiSZFsS7ZQRgWVgtVP"
+  "agendamento": "trig_01DvmmdiSZFsS7ZQRgWVgtVP",
+  "ids": {
+   "publicado_em": "2026-12-05 20:00",
+   "ig_media": "18135500251762014",
+   "ig_story": "18141145486730713",
+   "fb_110901733778456": "110901733778456_1840325448099068",
+   "fb_430641700123072": "430641700123072_122223417728482996"
+  }
  },
  {
   "data": "backlog-telhado-metal",
