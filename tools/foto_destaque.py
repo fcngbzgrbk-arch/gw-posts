@@ -29,6 +29,12 @@ def render(spec,W,H,out):
         bw=int(W*0.62); c.paste(photo(fotos[0],bw,top,spec.get('fy',0.55)),(0,0))
         sh=(top-gap)//2; sw=W-bw-gap
         c.paste(photo(fotos[1],sw,sh,0.5),(bw+gap,0)); c.paste(photo(fotos[2],sw,top-sh-gap,0.5),(bw+gap,sh+gap))
+    elif spec.get('modo')=='mosaico_h' and len(fotos)>=3:
+        # foto principal deitada em cima (largura toda) + 2 menores embaixo
+        gap=8; top=H-bar+60; mh=int(top*0.58)
+        c.paste(photo(fotos[0],W,mh,spec.get('fy',0.55)),(0,0))
+        sw=(W-gap)//2; sh2=top-mh-gap
+        c.paste(photo(fotos[1],sw,sh2,spec.get('fy1',0.4)),(0,mh+gap)); c.paste(photo(fotos[2],W-sw-gap,sh2,spec.get('fy2',0.3)),(sw+gap,mh+gap))
     else:
         c.paste(photo(fotos[0],W,H,spec.get('fy',0.55)),(0,0))
     c=c.convert('RGBA')
