@@ -1005,7 +1005,14 @@
   "modelo": "OBRA REAL",
   "pauta": "Instalação Condomínio Maria Julia (mosaico foto em destaque)",
   "foto": "fotos/141.jpg + 140 + 142",
-  "status": "aguardando_aprovacao",
-  "canais": "FB 2 páginas + IG feed+story"
+  "status": "publicado",
+  "canais": "FB 2 páginas + IG feed+story",
+  "ids": {
+   "publicado_em": "2026-12-05 06:38",
+   "ig_media": "17896466331617230",
+   "ig_story": "17918769621508144",
+   "fb_110901733778456": "110901733778456_1839562028175410",
+   "fb_430641700123072": "430641700123072_122223347102482996"
+  }
  }
 ]

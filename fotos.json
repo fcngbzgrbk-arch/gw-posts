@@ -1221,7 +1221,7 @@
   "drone": false,
   "tipo": "instalacao",
   "orientacao": "paisagem",
-  "status": "disponivel",
+  "status": "usada",
   "nota": "Enviada pelo Maicon em 05/12"
  },
  {
@@ -1232,7 +1232,7 @@
   "drone": false,
   "tipo": "detalhe_fixacao",
   "orientacao": "retrato",
-  "status": "disponivel",
+  "status": "usada",
   "nota": "Enviada pelo Maicon em 05/12"
  }
 ]
