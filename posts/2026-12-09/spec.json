@@ -1,8 +1,22 @@
 {
- "foto": "fotos/034.jpg",
- "selo": "JÁ TEM SOLAR?",
- "titulo": "A conta voltou\na subir?\n*Dá para ampliar*",
- "sub": "Ar novo, carro elétrico ou família maior. O sistema pode crescer junto com o seu consumo.",
+ "foto": "fotos/094.jpg",
+ "selo": "VOCÊ SABIA?",
+ "titulo": "O ar-condicionado\nda noite\n*cabe em 2 placas*",
+ "sub": "Um aparelho de 12.000 BTUs ligado umas 8 horas por noite pode somar perto de 150 kWh no mês. Duas placas geram isso.",
+ "stats": [
+  [
+   "~150 kWh",
+   "ar no mês"
+  ],
+  [
+   "~R$ 133",
+   "na CPFL"
+  ],
+  [
+   "2 placas",
+   "geram isso"
+  ]
+ ],
  "layout": "topo",
  "fy": 0.5
 }

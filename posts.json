@@ -891,40 +891,43 @@
   }
  },
  {
-  "data": "2026-12-03",
+  "data": "2026-12-09",
   "hora": "20:00",
   "modelo": "VOCÊ SABIA?",
   "pauta": "Ar-condicionado da noite cabe em 2 placas",
   "foto": "fotos/094.jpg",
-  "status": "aguardando_aprovacao",
-  "canais": "IG feed+story, FB 2 páginas via Windsor"
- },
- {
-  "data": "2026-12-04",
-  "hora": "20:00",
-  "modelo": "COMO FUNCIONA",
-  "pauta": "Carrossel: da foto da conta ao telhado gerando em 4 passos",
-  "foto": "fotos/021.jpg",
-  "status": "aguardando_aprovacao",
-  "canais": "IG carrossel (create_carousel_post) + story (capa); FB 2 páginas com a capa (arte_feed.jpg)",
-  "formato": "carrossel",
-  "slides": [
-   "posts/2026-12-04/slide01.jpg",
-   "posts/2026-12-04/slide02.jpg",
-   "posts/2026-12-04/slide03.jpg",
-   "posts/2026-12-04/slide04.jpg",
-   "posts/2026-12-04/slide05.jpg",
-   "posts/2026-12-04/slide06.jpg"
-  ]
+  "status": "aprovado",
+  "canais": "IG feed+story, FB 2 páginas via Windsor",
+  "aprovado_em": "2026-12-05 (Maicon: \"aprovados pode postar\")"
  },
  {
   "data": "2026-12-05",
   "hora": "20:00",
+  "modelo": "COMO FUNCIONA",
+  "pauta": "Carrossel: da foto da conta ao telhado gerando em 4 passos",
+  "foto": "fotos/021.jpg",
+  "status": "aprovado",
+  "canais": "IG carrossel (create_carousel_post) + story (capa); FB 2 páginas com a capa (arte_feed.jpg)",
+  "formato": "carrossel",
+  "slides": [
+   "posts/2026-12-05/slide01.jpg",
+   "posts/2026-12-05/slide02.jpg",
+   "posts/2026-12-05/slide03.jpg",
+   "posts/2026-12-05/slide04.jpg",
+   "posts/2026-12-05/slide05.jpg",
+   "posts/2026-12-05/slide06.jpg"
+  ],
+  "aprovado_em": "2026-12-05 (Maicon: \"aprovados pode postar\")"
+ },
+ {
+  "data": "backlog-telhado-metal",
+  "hora": "20:00",
   "modelo": "OBRA REAL",
   "pauta": "Telhado de metal também gera economia",
   "foto": "fotos/099.jpg",
-  "status": "aguardando_aprovacao",
-  "canais": "IG feed+story, FB 2 páginas via Windsor"
+  "status": "adiado",
+  "canais": "IG feed+story, FB 2 páginas via Windsor",
+  "nota": "Adiado pelo novo cronograma aprovado em 05/12"
  },
  {
   "data": "2026-12-06",
@@ -932,8 +935,9 @@
   "modelo": "PERGUNTA RÁPIDA",
   "pauta": "O que você faria com R$ 500 a mais por mês?",
   "foto": "fotos/100.jpg",
-  "status": "aguardando_aprovacao",
-  "canais": "IG feed+story, FB 2 páginas via Windsor"
+  "status": "aprovado",
+  "canais": "IG feed+story, FB 2 páginas via Windsor",
+  "aprovado_em": "2026-12-05 (Maicon: \"aprovados pode postar\")"
  },
  {
   "data": "2026-12-07",
@@ -941,8 +945,9 @@
   "modelo": "EMPRESAS",
   "pauta": "Fim de ano aberto até tarde, conta lá em cima",
   "foto": "fotos/057.jpg",
-  "status": "aguardando_aprovacao",
-  "canais": "IG feed+story, FB 2 páginas via Windsor"
+  "status": "aprovado",
+  "canais": "IG feed+story, FB 2 páginas via Windsor",
+  "aprovado_em": "2026-12-05 (Maicon: \"aprovados pode postar\")"
  },
  {
   "data": "2026-12-08",
@@ -950,7 +955,7 @@
   "modelo": "MITO OU VERDADE?",
   "pauta": "Carrossel: 4 coisas que falam por aí",
   "foto": "fotos/024.jpg",
-  "status": "aguardando_aprovacao",
+  "status": "aprovado",
   "canais": "IG carrossel (create_carousel_post) + story (capa); FB 2 páginas com a capa (arte_feed.jpg)",
   "formato": "carrossel",
   "slides": [
@@ -960,16 +965,18 @@
    "posts/2026-12-08/slide04.jpg",
    "posts/2026-12-08/slide05.jpg",
    "posts/2026-12-08/slide06.jpg"
-  ]
+  ],
+  "aprovado_em": "2026-12-05 (Maicon: \"aprovados pode postar\")"
  },
  {
-  "data": "2026-12-09",
+  "data": "backlog-ampliacao-drone",
   "hora": "20:00",
   "modelo": "JÁ TEM SOLAR?",
   "pauta": "A conta voltou a subir? Dá para ampliar",
   "foto": "fotos/034.jpg",
-  "status": "aguardando_aprovacao",
-  "canais": "IG feed+story, FB 2 páginas via Windsor"
+  "status": "cancelado",
+  "canais": "IG feed+story, FB 2 páginas via Windsor",
+  "nota": "Substituído pela ampliação real publicada em 04/12"
  },
  {
   "data": "2026-12-04-ampliacao",
