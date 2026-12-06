@@ -944,10 +944,17 @@
   "modelo": "PERGUNTA RÁPIDA",
   "pauta": "O que você faria com R$ 500 a mais por mês?",
   "foto": "fotos/100.jpg",
-  "status": "aprovado",
+  "status": "publicado",
   "canais": "IG feed+story, FB 2 páginas via Windsor",
   "aprovado_em": "2026-12-05 (Maicon: \"aprovados pode postar\")",
-  "agendamento": "trig_01FcimfixfbwqwkkRiVLbPTX"
+  "agendamento": "trig_01FcimfixfbwqwkkRiVLbPTX",
+  "ids": {
+   "publicado_em": "2026-12-06 20:00",
+   "ig_media": "18033880760922193",
+   "ig_story": "18139091350710182",
+   "fb_110901733778456": "110901733778456_1841734467958166",
+   "fb_430641700123072": "430641700123072_122223537764482996"
+  }
  },
  {
   "data": "2026-12-07",
