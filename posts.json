@@ -962,10 +962,17 @@
   "modelo": "EMPRESAS",
   "pauta": "Fim de ano aberto até tarde, conta lá em cima",
   "foto": "fotos/057.jpg",
-  "status": "aprovado",
+  "status": "publicado",
   "canais": "IG feed+story, FB 2 páginas via Windsor",
   "aprovado_em": "2026-12-05 (Maicon: \"aprovados pode postar\")",
-  "agendamento": "trig_01CCkyowi8fYVAZCn7CaD74u"
+  "agendamento": "trig_01CCkyowi8fYVAZCn7CaD74u",
+  "ids": {
+   "publicado_em": "2026-12-07 20:00",
+   "ig_media": "17914124154571489",
+   "ig_story": "17959647525331283",
+   "fb_110901733778456": "110901733778456_1843135121151434",
+   "fb_430641700123072": "430641700123072_122223651806482996"
+  }
  },
  {
   "data": "2026-12-08",
