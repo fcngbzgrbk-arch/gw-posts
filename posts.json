@@ -980,7 +980,7 @@
   "modelo": "MITO OU VERDADE?",
   "pauta": "Carrossel: 4 coisas que falam por aí",
   "foto": "fotos/024.jpg",
-  "status": "aprovado",
+  "status": "publicado",
   "canais": "IG carrossel (create_carousel_post) + story (capa); FB 2 páginas com a capa (arte_feed.jpg)",
   "formato": "carrossel",
   "slides": [
@@ -992,7 +992,15 @@
    "posts/2026-12-08/slide06.jpg"
   ],
   "aprovado_em": "2026-12-05 (Maicon: \"aprovados pode postar\")",
-  "agendamento": "trig_01HvFevH1HS5JX1KQoSSBXeJ"
+  "agendamento": "trig_01HvFevH1HS5JX1KQoSSBXeJ",
+  "nota_fb": "FB recebeu só a capa, então a legenda do FB incluiu as 4 respostas (mito/verdade)",
+  "ids": {
+   "publicado_em": "2026-12-08 20:00",
+   "ig_media": "18225061381351935",
+   "ig_story": "18156970255541942",
+   "fb_110901733778456": "110901733778456_1844514887680124",
+   "fb_430641700123072": "430641700123072_122223777776482996"
+  }
  },
  {
   "data": "backlog-ampliacao-drone",
