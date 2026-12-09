@@ -1,0 +1,23 @@
+{
+ "foto": "fotos/058.jpg",
+ "selo": "FAÇA A CONTA",
+ "titulo": "Conta de R$ 800?\n*Parcela a partir*\n*de R$ 381,50*",
+ "sub": "Kit de 12 placas: uns 900 kWh por mês, energia que vale cerca de R$ 801 na CPFL.",
+ "stats": [
+  [
+   "96x",
+   "a partir de*"
+  ],
+  [
+   "0",
+   "de entrada"
+  ],
+  [
+   "80%",
+   "economia média"
+  ]
+ ],
+ "rodape": "*Mediante simulação e aprovação de crédito",
+ "layout": "topo",
+ "fy": 0.5
+}

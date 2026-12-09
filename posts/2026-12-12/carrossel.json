@@ -1,0 +1,41 @@
+{
+ "capa": {
+  "foto": "fotos/019.jpg",
+  "selo": "ANTES DE FECHAR",
+  "titulo": "5 perguntas para\nfazer antes de\n*fechar energia solar*",
+  "sub": "Vale para qualquer empresa, inclusive a GW. Arrasta.",
+  "layout": "topo",
+  "fy": 0.5
+ },
+ "slides": [
+  {
+   "num": "01",
+   "titulo": "A homologação\n*está inclusa?*",
+   "texto": "Projeto, pedido de acesso à CPFL e acompanhamento até a troca do medidor. Na GW, fica tudo por nossa conta."
+  },
+  {
+   "num": "02",
+   "titulo": "Tem visita técnica\n*antes de fechar?*",
+   "texto": "Sem visita, o projeto é chute. A GW confere telhado, sombra e quadro elétrico antes da proposta final."
+  },
+  {
+   "num": "03",
+   "titulo": "Quais são\n*as garantias?*",
+   "texto": "Placas, microinversores e instalação têm garantias diferentes. Peça tudo por escrito na proposta."
+  },
+  {
+   "num": "04",
+   "titulo": "Como vou acompanhar\n*a geração?*",
+   "texto": "Com monitoramento pelo app você vê quanto o sistema gera todo dia, direto no celular."
+  },
+  {
+   "num": "05",
+   "titulo": "Quem atende\n*depois da instalação?*",
+   "texto": "Prefira empresa da região, que vem rápido se precisar. A GW está em Rio Preto há 7 anos."
+  }
+ ],
+ "fim": {
+  "titulo": "Quer as respostas\n*por escrito?*",
+  "texto": "Peça sua simulação gratuita e receba tudo na proposta."
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "foto": "fotos/132.jpg",
+ "selo": "CARRO ELÉTRICO",
+ "titulo": "Vai de carro elétrico?\n*Abastece com o sol*",
+ "sub": "Rodar uns 1.000 km por mês gasta perto de 150 kWh. Duas placas a mais no telhado geram isso.",
+ "stats": [
+  [
+   "~150 kWh",
+   "1.000 km no mês"
+  ],
+  [
+   "2 placas",
+   "geram isso"
+  ]
+ ],
+ "layout": "topo",
+ "fy": 0.5
+}

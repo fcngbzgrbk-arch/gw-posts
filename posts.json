@@ -1050,5 +1050,78 @@
    "fb_110901733778456": "110901733778456_1839562028175410",
    "fb_430641700123072": "430641700123072_122223347102482996"
   }
+ },
+ {
+  "data": "2026-12-10",
+  "hora": "20:00",
+  "modelo": "OBRA REAL",
+  "pauta": "Telhado de metal também gera economia (mosaico foto em destaque)",
+  "foto": "fotos/099.jpg",
+  "status": "aguardando_aprovacao",
+  "canais": "IG feed+story, FB 2 páginas via Windsor"
+ },
+ {
+  "data": "2026-12-11",
+  "hora": "20:00",
+  "modelo": "VOCÊ SABIA?",
+  "pauta": "Férias: o telhado continua gerando crédito (60 meses)",
+  "foto": "fotos/023.jpg",
+  "status": "aguardando_aprovacao",
+  "canais": "IG feed+story, FB 2 páginas via Windsor"
+ },
+ {
+  "data": "2026-12-12",
+  "hora": "20:00",
+  "modelo": "ANTES DE FECHAR",
+  "pauta": "Carrossel: 5 perguntas antes de fechar energia solar",
+  "foto": "fotos/019.jpg",
+  "status": "aguardando_aprovacao",
+  "canais": "IG carrossel + story (capa); FB 2 páginas com a capa",
+  "formato": "carrossel",
+  "slides": [
+   "posts/2026-12-12/slide01.jpg",
+   "posts/2026-12-12/slide02.jpg",
+   "posts/2026-12-12/slide03.jpg",
+   "posts/2026-12-12/slide04.jpg",
+   "posts/2026-12-12/slide05.jpg",
+   "posts/2026-12-12/slide06.jpg",
+   "posts/2026-12-12/slide07.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-13",
+  "hora": "20:00",
+  "modelo": "ENQUETE",
+  "pauta": "E você, já tem energia solar? Comenta 1, 2 ou 3",
+  "foto": "fotos/101.jpg",
+  "status": "aguardando_aprovacao",
+  "canais": "IG feed+story, FB 2 páginas via Windsor"
+ },
+ {
+  "data": "2026-12-14",
+  "hora": "20:00",
+  "modelo": "CHÁCARA E SÍTIO",
+  "pauta": "Bomba d'água, freezer e poço no sol",
+  "foto": "fotos/041.jpg",
+  "status": "aguardando_aprovacao",
+  "canais": "IG feed+story, FB 2 páginas via Windsor"
+ },
+ {
+  "data": "2026-12-15",
+  "hora": "20:00",
+  "modelo": "FAÇA A CONTA",
+  "pauta": "Conta de R$ 800? Parcela a partir de R$ 381,50",
+  "foto": "fotos/058.jpg",
+  "status": "aguardando_aprovacao",
+  "canais": "IG feed+story, FB 2 páginas via Windsor"
+ },
+ {
+  "data": "2026-12-16",
+  "hora": "20:00",
+  "modelo": "CARRO ELÉTRICO",
+  "pauta": "Vai de carro elétrico? Abastece com o sol",
+  "foto": "fotos/132.jpg",
+  "status": "aguardando_aprovacao",
+  "canais": "IG feed+story, FB 2 páginas via Windsor"
  }
 ]

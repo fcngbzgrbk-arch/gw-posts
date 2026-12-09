@@ -1,0 +1,18 @@
+{
+ "foto": "fotos/023.jpg",
+ "selo": "VOCÊ SABIA?",
+ "titulo": "Viajou nas férias?\n*O telhado continua*\n*gerando crédito*",
+ "sub": "Com a casa vazia, quase toda a energia gerada vira crédito na CPFL. E esse crédito vale por 5 anos.",
+ "stats": [
+  [
+   "60 meses",
+   "validade do crédito"
+  ],
+  [
+   "80%",
+   "economia média"
+  ]
+ ],
+ "layout": "topo",
+ "fy": 0.5
+}
