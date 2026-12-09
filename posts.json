@@ -896,10 +896,17 @@
   "modelo": "VOCÊ SABIA?",
   "pauta": "Ar-condicionado da noite cabe em 2 placas",
   "foto": "fotos/094.jpg",
-  "status": "aprovado",
+  "status": "publicado",
   "canais": "IG feed+story, FB 2 páginas via Windsor",
   "aprovado_em": "2026-12-05 (Maicon: \"aprovados pode postar\")",
-  "agendamento": "trig_01Ng5DJGNXE6MDepBBPvVEx6"
+  "agendamento": "trig_01Ng5DJGNXE6MDepBBPvVEx6",
+  "ids": {
+   "publicado_em": "2026-12-09 20:00",
+   "ig_media": "18124202989967332",
+   "ig_story": "18616819405064941",
+   "fb_110901733778456": "110901733778456_1845879554210324",
+   "fb_430641700123072": "430641700123072_122223893228482996"
+  }
  },
  {
   "data": "2026-12-05",
