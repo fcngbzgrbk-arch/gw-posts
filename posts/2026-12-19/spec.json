@@ -1,0 +1,18 @@
+{
+ "foto": "fotos/034.jpg",
+ "selo": "JÁ TEM SOLAR?",
+ "titulo": "Sua conta subiu\nmesmo com solar?\n*Tem explicação*",
+ "sub": "Sempre fica a taxa mínima da CPFL e a iluminação pública. E no verão o ar fica ligado e o consumo cresce: pode ser hora de ampliar.",
+ "stats": [
+  [
+   "+1 placa",
+   "~75 kWh/mês"
+  ],
+  [
+   "~R$ 67",
+   "de energia/mês"
+  ]
+ ],
+ "layout": "esquerda",
+ "fy": 0.35
+}
