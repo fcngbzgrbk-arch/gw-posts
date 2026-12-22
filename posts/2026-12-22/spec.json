@@ -1,0 +1,23 @@
+{
+ "foto": "fotos/115.jpg",
+ "selo": "MITO OU VERDADE?",
+ "titulo": "A luz subiu 9,3%.\nQuem tem solar\n*sente menos?*",
+ "sub": "VERDADE. Cada kWh que o seu telhado gera é um kWh a menos comprado da CPFL. Quanto mais a tarifa sobe, mais vale a energia que você produz.",
+ "stats": [
+  [
+   "9,3%",
+   "tarifa em 2026*"
+  ],
+  [
+   "900",
+   "kWh/mês, 12 placas"
+  ],
+  [
+   "R$ 801",
+   "de energia/mês"
+  ]
+ ],
+ "rodape": "*Aneel · Economia média de 80% · Rio Preto e região",
+ "layout": "topo",
+ "fy": 0.55
+}
