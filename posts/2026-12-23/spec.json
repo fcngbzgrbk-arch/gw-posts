@@ -1,0 +1,22 @@
+{
+ "foto": "fotos/109.jpg",
+ "selo": "JÁ TEM SOLAR?",
+ "titulo": "Antes da ceia,\nolhe o app\n*do seu solar.*",
+ "sub": "Casa cheia, forno e ar ligados: é quando você mais quer o sistema gerando. Confira hoje, antes do feriado.",
+ "stats": [
+  [
+   "1",
+   "abra o app"
+  ],
+  [
+   "2",
+   "compare a geração"
+  ],
+  [
+   "3",
+   "chame a GW"
+  ]
+ ],
+ "layout": "esquerda",
+ "fy": 0.0
+}

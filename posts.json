@@ -1177,5 +1177,19 @@
   "foto": "fotos/115.jpg",
   "status": "aguardando_aprovacao",
   "canais": "IG feed+story, FB 2 páginas via Windsor"
+ },
+ {
+  "data": "2026-12-23",
+  "pauta": "Antes da ceia, olhe o app do seu solar (checagem de 1 minuto antes das festas)",
+  "foto": "fotos/109.jpg",
+  "status": "aguardando_aprovacao",
+  "dia": "qua",
+  "selo": "JÁ TEM SOLAR?",
+  "pilar": "Manutenção",
+  "publico": "Já tem solar",
+  "horario": "20:00",
+  "arte_feed": "posts/2026-12-23/arte_feed.jpg",
+  "arte_story": "posts/2026-12-23/arte_story.jpg",
+  "legenda": "posts/2026-12-23/legenda.txt"
  }
 ]
