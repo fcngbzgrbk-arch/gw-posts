@@ -1052,131 +1052,144 @@
   }
  },
  {
-  "data": "2026-12-10",
+  "data": "backlog-2026-12-10",
   "hora": "20:00",
   "modelo": "OBRA REAL",
   "pauta": "Telhado de metal também gera economia (mosaico foto em destaque)",
   "foto": "fotos/099.jpg",
-  "status": "aguardando_aprovacao",
-  "canais": "IG feed+story, FB 2 páginas via Windsor"
+  "status": "backlog",
+  "canais": "IG feed+story, FB 2 páginas via Windsor",
+  "nota": "Não publicado (sem aprovação na data); pasta posts/backlog/"
  },
  {
-  "data": "2026-12-11",
+  "data": "2026-12-31",
   "hora": "20:00",
   "modelo": "VOCÊ SABIA?",
   "pauta": "Férias: o telhado continua gerando crédito (60 meses)",
   "foto": "fotos/023.jpg",
-  "status": "aguardando_aprovacao",
-  "canais": "IG feed+story, FB 2 páginas via Windsor"
+  "status": "aprovado",
+  "canais": "IG feed+story, FB 2 páginas via Windsor",
+  "aprovado_em": "2026-12-23 (Maicon: \"Aprovado, pode postar\")"
  },
  {
-  "data": "2026-12-12",
+  "data": "2026-12-28",
   "hora": "20:00",
   "modelo": "ANTES DE FECHAR",
   "pauta": "Carrossel: 5 perguntas antes de fechar energia solar",
   "foto": "fotos/019.jpg",
-  "status": "aguardando_aprovacao",
+  "status": "aprovado",
   "canais": "IG carrossel + story (capa); FB 2 páginas com a capa",
   "formato": "carrossel",
   "slides": [
-   "posts/2026-12-12/slide01.jpg",
-   "posts/2026-12-12/slide02.jpg",
-   "posts/2026-12-12/slide03.jpg",
-   "posts/2026-12-12/slide04.jpg",
-   "posts/2026-12-12/slide05.jpg",
-   "posts/2026-12-12/slide06.jpg",
-   "posts/2026-12-12/slide07.jpg"
-  ]
+   "posts/2026-12-28/slide01.jpg",
+   "posts/2026-12-28/slide02.jpg",
+   "posts/2026-12-28/slide03.jpg",
+   "posts/2026-12-28/slide04.jpg",
+   "posts/2026-12-28/slide05.jpg",
+   "posts/2026-12-28/slide06.jpg",
+   "posts/2026-12-28/slide07.jpg"
+  ],
+  "aprovado_em": "2026-12-23 (Maicon: \"Aprovado, pode postar\")"
  },
  {
-  "data": "2026-12-13",
+  "data": "2026-12-25",
   "hora": "20:00",
   "modelo": "ENQUETE",
   "pauta": "E você, já tem energia solar? Comenta 1, 2 ou 3",
   "foto": "fotos/101.jpg",
-  "status": "aguardando_aprovacao",
-  "canais": "IG feed+story, FB 2 páginas via Windsor"
+  "status": "aprovado",
+  "canais": "IG feed+story, FB 2 páginas via Windsor",
+  "aprovado_em": "2026-12-23 (Maicon: \"Aprovado, pode postar\")"
  },
  {
-  "data": "2026-12-14",
+  "data": "backlog-2026-12-14",
   "hora": "20:00",
   "modelo": "CHÁCARA E SÍTIO",
   "pauta": "Bomba d'água, freezer e poço no sol",
   "foto": "fotos/041.jpg",
-  "status": "aguardando_aprovacao",
-  "canais": "IG feed+story, FB 2 páginas via Windsor"
+  "status": "backlog",
+  "canais": "IG feed+story, FB 2 páginas via Windsor",
+  "nota": "Não publicado (sem aprovação na data); pasta posts/backlog/"
  },
  {
-  "data": "2026-12-15",
+  "data": "backlog-2026-12-15",
   "hora": "20:00",
   "modelo": "FAÇA A CONTA",
   "pauta": "Conta de R$ 800? Parcela a partir de R$ 381,50",
   "foto": "fotos/058.jpg",
-  "status": "aguardando_aprovacao",
-  "canais": "IG feed+story, FB 2 páginas via Windsor"
+  "status": "backlog",
+  "canais": "IG feed+story, FB 2 páginas via Windsor",
+  "nota": "Não publicado (sem aprovação na data); pasta posts/backlog/"
  },
  {
-  "data": "2026-12-16",
+  "data": "backlog-2026-12-16",
   "hora": "20:00",
   "modelo": "CARRO ELÉTRICO",
   "pauta": "Vai de carro elétrico? Abastece com o sol",
   "foto": "fotos/132.jpg",
-  "status": "aguardando_aprovacao",
-  "canais": "IG feed+story, FB 2 páginas via Windsor"
+  "status": "backlog",
+  "canais": "IG feed+story, FB 2 páginas via Windsor",
+  "nota": "Não publicado (sem aprovação na data); pasta posts/backlog/"
  },
  {
-  "data": "2026-12-17",
+  "data": "backlog-2026-12-17",
   "hora": "20:00",
   "modelo": "OBRA REAL",
   "pauta": "Piscina cheia no verão, telhado gerando (mosaico foto em destaque, obra20)",
   "foto": "fotos/116.jpg + 113 + 120",
-  "status": "aguardando_aprovacao",
-  "canais": "IG feed+story, FB 2 páginas via Windsor"
+  "status": "backlog",
+  "canais": "IG feed+story, FB 2 páginas via Windsor",
+  "nota": "Não publicado (sem aprovação na data); pasta posts/backlog/"
  },
  {
-  "data": "2026-12-18",
-  "hora": "12:00",
+  "data": "2026-12-26",
+  "hora": "20:00",
   "modelo": "PARCELA × CONTA",
   "pauta": "Retrospectiva 2026 da sua conta de luz: R$ 600 × 12 = R$ 7.200 — kit 8 placas 96x R$ 277,45 (sem entrada + carência)",
   "foto": "fotos/095.jpg",
-  "status": "aguardando_aprovacao",
-  "canais": "IG feed+story, FB 2 páginas via Windsor"
+  "status": "aprovado",
+  "canais": "IG feed+story, FB 2 páginas via Windsor",
+  "aprovado_em": "2026-12-23 (Maicon: \"Aprovado, pode postar\")"
  },
  {
-  "data": "2026-12-19",
+  "data": "2026-12-30",
   "hora": "20:00",
   "modelo": "JÁ TEM SOLAR?",
   "pauta": "Sua conta subiu mesmo com solar? Tem explicação (taxa mínima + verão = hora de ampliar)",
   "foto": "fotos/034.jpg",
-  "status": "aguardando_aprovacao",
-  "canais": "IG feed+story, FB 2 páginas via Windsor"
+  "status": "aprovado",
+  "canais": "IG feed+story, FB 2 páginas via Windsor",
+  "aprovado_em": "2026-12-23 (Maicon: \"Aprovado, pode postar\")"
  },
  {
-  "data": "2026-12-20",
+  "data": "2026-12-27",
   "hora": "20:00",
   "modelo": "BASTIDORES",
   "pauta": "Retrospectiva GW 2026: 2026 foi ano de telhado gerando (mosaico foto em destaque, 3 obras)",
   "foto": "fotos/125.jpg + 098 + 013 (mosaico_h)",
-  "status": "aguardando_aprovacao",
-  "canais": "IG feed+story, FB 2 páginas via Windsor"
+  "status": "aprovado",
+  "canais": "IG feed+story, FB 2 páginas via Windsor",
+  "aprovado_em": "2026-12-23 (Maicon: \"Aprovado, pode postar\")"
  },
  {
-  "data": "2026-12-21",
+  "data": "backlog-2026-12-21",
   "hora": "20:00",
   "modelo": "OBRA REAL",
   "pauta": "Início do verão: hoje é o dia mais longo do ano (obra em comércio, foto em destaque, letreiro do cliente cortado)",
   "foto": "fotos/006.jpg",
-  "status": "aguardando_aprovacao",
-  "canais": "IG feed+story, FB 2 páginas via Windsor"
+  "status": "backlog",
+  "canais": "IG feed+story, FB 2 páginas via Windsor",
+  "nota": "Não publicado (sem aprovação na data); pasta posts/backlog/"
  },
  {
-  "data": "2026-12-22",
+  "data": "2026-12-29",
   "hora": "20:00",
   "modelo": "MITO OU VERDADE?",
   "pauta": "A conta de luz subiu 9,3% em 2026. Quem tem solar sente menos? (verdade; fonte Aneel InfoTarifa)",
   "foto": "fotos/115.jpg",
-  "status": "aguardando_aprovacao",
-  "canais": "IG feed+story, FB 2 páginas via Windsor"
+  "status": "aprovado",
+  "canais": "IG feed+story, FB 2 páginas via Windsor",
+  "aprovado_em": "2026-12-23 (Maicon: \"Aprovado, pode postar\")"
  },
  {
   "data": "2026-12-23",
@@ -1185,6 +1198,17 @@
   "foto": "fotos/109.jpg",
   "hora": "20:00",
   "canais": "IG feed+story, FB 2 páginas via Windsor",
-  "status": "aguardando_aprovacao"
+  "status": "aprovado",
+  "aprovado_em": "2026-12-23 (Maicon: \"Aprovado, pode postar\")"
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "20:00",
+  "modelo": "BOAS FESTAS",
+  "pauta": "Feliz Natal de toda a equipe GW (foto em destaque)",
+  "foto": "fotos/137.jpg",
+  "canais": "IG feed+story, FB 2 páginas via Windsor",
+  "status": "aprovado",
+  "aprovado_em": "2026-12-23 (Maicon: \"Aprovado, pode postar\")"
  }
 ]
