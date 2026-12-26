@@ -1151,10 +1151,17 @@
   "modelo": "PARCELA × CONTA",
   "pauta": "Retrospectiva 2026 da sua conta de luz: R$ 600 × 12 = R$ 7.200 — kit 8 placas 96x R$ 277,45 (sem entrada + carência)",
   "foto": "fotos/095.jpg",
-  "status": "aprovado",
+  "status": "publicado",
   "canais": "IG feed+story, FB 2 páginas via Windsor",
   "aprovado_em": "2026-12-23 (Maicon: \"Aprovado, pode postar\")",
-  "agendamento": "trig_01TbCks8FScc5jdgb6SzyGdJ"
+  "agendamento": "trig_01TbCks8FScc5jdgb6SzyGdJ",
+  "ids": {
+   "publicado_em": "2026-12-26 20:00",
+   "ig_media": "17911494321346376",
+   "ig_story": "18000499038111450",
+   "fb_110901733778456": "110901733778456_1867441362054143",
+   "fb_430641700123072": "430641700123072_122225941076482996"
+  }
  },
  {
   "data": "2026-12-30",
