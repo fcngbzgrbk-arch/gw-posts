@@ -1094,7 +1094,7 @@
   "agendamento": "trig_012uBP6ejNM4vKh6VTp4FoCK"
  },
  {
-  "data": "2026-12-25",
+  "data": "2027-01-01",
   "hora": "20:00",
   "modelo": "ENQUETE",
   "pauta": "E você, já tem energia solar? Comenta 1, 2 ou 3",
@@ -1102,7 +1102,8 @@
   "status": "aprovado",
   "canais": "IG feed+story, FB 2 páginas via Windsor",
   "aprovado_em": "2026-12-23 (Maicon: \"Aprovado, pode postar\")",
-  "agendamento": "trig_013CtB1rVDknzkGGvScTgwM5"
+  "agendamento": "trig_013CtB1rVDknzkGGvScTgwM5",
+  "nota": "Remarcado: não saiu em 25/12 (aprovação da ação pendente)"
  },
  {
   "data": "backlog-2026-12-14",
@@ -1205,9 +1206,10 @@
   "foto": "fotos/109.jpg",
   "hora": "20:00",
   "canais": "IG feed+story, FB 2 páginas via Windsor",
-  "status": "aprovado",
+  "status": "cancelado",
   "aprovado_em": "2026-12-23 (Maicon: \"Aprovado, pode postar\")",
-  "agendamento": "trig_01YU1m5t68SrEfsQzRJmthaj"
+  "agendamento": "trig_01YU1m5t68SrEfsQzRJmthaj",
+  "nota": "Não saiu em 23/12 (aprovação da ação pendente); tema da ceia ficou velho"
  },
  {
   "data": "2026-12-24",
@@ -1216,8 +1218,15 @@
   "pauta": "Feliz Natal de toda a equipe GW (foto em destaque)",
   "foto": "fotos/137.jpg",
   "canais": "IG feed+story, FB 2 páginas via Windsor",
-  "status": "aprovado",
+  "status": "publicado",
   "aprovado_em": "2026-12-23 (Maicon: \"Aprovado, pode postar\")",
-  "agendamento": "trig_01PBL7zP47TV6ua8g1HStQb5"
+  "agendamento": "trig_01PBL7zP47TV6ua8g1HStQb5",
+  "ids": {
+   "publicado_em": "2026-12-26 (atrasado: aprovação da ação pendente em 24 e 25/12)",
+   "ig_media": "18110390687196845",
+   "ig_story": "18105902006093614",
+   "fb_110901733778456": "110901733778456_1867335082064771",
+   "fb_430641700123072": "430641700123072_122225927078482996"
+  }
  }
 ]
