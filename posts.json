@@ -1180,10 +1180,17 @@
   "modelo": "BASTIDORES",
   "pauta": "Retrospectiva GW 2026: 2026 foi ano de telhado gerando (mosaico foto em destaque, 3 obras)",
   "foto": "fotos/125.jpg + 098 + 013 (mosaico_h)",
-  "status": "aprovado",
+  "status": "publicado",
   "canais": "IG feed+story, FB 2 páginas via Windsor",
   "aprovado_em": "2026-12-23 (Maicon: \"Aprovado, pode postar\")",
-  "agendamento": "trig_01BbvGTY5WNdfi1dL5MtTNyQ"
+  "agendamento": "trig_01BbvGTY5WNdfi1dL5MtTNyQ",
+  "ids": {
+   "publicado_em": "2026-12-27 20:00",
+   "ig_media": "18121411886275030",
+   "ig_story": "18423862771093499",
+   "fb_110901733778456": "110901733778456_1868633185268294",
+   "fb_430641700123072": "430641700123072_122226061886482996"
+  }
  },
  {
   "data": "backlog-2026-12-21",
