@@ -1078,7 +1078,7 @@
   "modelo": "ANTES DE FECHAR",
   "pauta": "Carrossel: 5 perguntas antes de fechar energia solar",
   "foto": "fotos/019.jpg",
-  "status": "aprovado",
+  "status": "publicado",
   "canais": "IG carrossel + story (capa); FB 2 páginas com a capa",
   "formato": "carrossel",
   "slides": [
@@ -1091,7 +1091,14 @@
    "posts/2026-12-28/slide07.jpg"
   ],
   "aprovado_em": "2026-12-23 (Maicon: \"Aprovado, pode postar\")",
-  "agendamento": "trig_012uBP6ejNM4vKh6VTp4FoCK"
+  "agendamento": "trig_012uBP6ejNM4vKh6VTp4FoCK",
+  "ids": {
+   "publicado_em": "2026-12-28 20:00",
+   "ig_media": "17998398711073988",
+   "ig_story": "17989464894131017",
+   "fb_110901733778456": "110901733778456_1870111785120434",
+   "fb_430641700123072": "430641700123072_122226175214482996"
+  }
  },
  {
   "data": "2027-01-01",
