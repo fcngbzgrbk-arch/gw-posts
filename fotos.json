@@ -1234,5 +1234,23 @@
   "orientacao": "retrato",
   "status": "usada",
   "nota": "Enviada pelo Maicon em 05/12"
+ },
+ {
+  "id": "143",
+  "tipo": "estudo_projeto",
+  "status": "usada",
+  "nota": "Drone + projeto + estudo de sombra, enviado pelo Maicon em 30/12"
+ },
+ {
+  "id": "144",
+  "tipo": "estudo_projeto",
+  "status": "usada",
+  "nota": "Drone + projeto + estudo de sombra, enviado pelo Maicon em 30/12"
+ },
+ {
+  "id": "145",
+  "tipo": "estudo_projeto",
+  "status": "usada",
+  "nota": "Drone + projeto + estudo de sombra, enviado pelo Maicon em 30/12"
  }
 ]

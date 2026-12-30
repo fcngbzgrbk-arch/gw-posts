@@ -113,3 +113,6 @@ Posts com `"formato": "carrossel"` em posts.json: gerar com `python3 carrossel.p
 
 ## Modelo "foto em destaque" (pedido do Maicon em 04/12)
 Para fotos de obra que ele manda: `python3 tools/foto_destaque.py spec.json pasta` (foto clara em tela cheia, sem véu escuro, texto só numa faixa embaixo). `"modo":"mosaico"` com 3 fotos = 1 grande + 2 menores (a opção que ele escolheu na ampliação de 04/12). `"modo":"mosaico_h"` = foto deitada grande em cima + 2 menores embaixo (bom quando a melhor foto é horizontal). Ele mandou fotos com "montar imagem e destacar instalação" = usar este modelo e publicar no FB + IG após o ok. Spec: `fotos`, `modo`, `fy`, `selo`, `titulo` (linha com *...* em amarelo), `sub`. Ele NÃO gostou do véu escuro do arte.py em foto de obra: "quero a foto em evidência".
+
+## Arte neon "projeto personalizado" (aprovada pelo Maicon em 30/12: "gostei, poderia ser um pouquinho melhor")
+`python3 tools/neon_projeto.py pasta` — fundo verde-escuro com grade, molduras neon verdes, título com destaque amarelo brilhando, 3 painéis numerados (01 telhado/drone, 02 projeto das placas, 03 estudo de sol e sombra + legenda), botão verde com WhatsApp. Usar quando ele mandar drone + layout + mapa de sombra de um cliente. Próxima versão: caprichar mais (ele achou que dá para melhorar).
