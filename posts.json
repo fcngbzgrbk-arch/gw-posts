@@ -1176,10 +1176,17 @@
   "modelo": "JÁ TEM SOLAR?",
   "pauta": "Sua conta subiu mesmo com solar? Tem explicação (taxa mínima + verão = hora de ampliar)",
   "foto": "fotos/034.jpg",
-  "status": "aprovado",
+  "status": "publicado",
   "canais": "IG feed+story, FB 2 páginas via Windsor",
   "aprovado_em": "2026-12-23 (Maicon: \"Aprovado, pode postar\")",
-  "agendamento": "trig_018Mq7pnXDAoG8yQ63zz4bTR"
+  "agendamento": "trig_018Mq7pnXDAoG8yQ63zz4bTR",
+  "ids": {
+   "publicado_em": "2026-12-30 20:00",
+   "ig_media": "18151618099596916",
+   "ig_story": "18125526557005714",
+   "fb_110901733778456": "110901733778456_1872531381545141",
+   "fb_430641700123072": "430641700123072_122226420812482996"
+  }
  },
  {
   "data": "2026-12-27",
