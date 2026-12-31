@@ -1052,14 +1052,14 @@
   }
  },
  {
-  "data": "backlog-2026-12-10",
+  "data": "2027-01-02",
   "hora": "20:00",
   "modelo": "OBRA REAL",
   "pauta": "Telhado de metal também gera economia (mosaico foto em destaque)",
   "foto": "fotos/099.jpg",
-  "status": "backlog",
+  "status": "aguardando_aprovacao",
   "canais": "IG feed+story, FB 2 páginas via Windsor",
-  "nota": "Não publicado (sem aprovação na data); pasta posts/backlog/"
+  "nota": "Do backlog de dezembro"
  },
  {
   "data": "2026-12-31",
@@ -1067,10 +1067,17 @@
   "modelo": "VOCÊ SABIA?",
   "pauta": "Férias: o telhado continua gerando crédito (60 meses)",
   "foto": "fotos/023.jpg",
-  "status": "aprovado",
+  "status": "publicado",
   "canais": "IG feed+story, FB 2 páginas via Windsor",
   "aprovado_em": "2026-12-23 (Maicon: \"Aprovado, pode postar\")",
-  "agendamento": "trig_01DyurMsWmi5zkuRf47wvwDP"
+  "agendamento": "trig_01DyurMsWmi5zkuRf47wvwDP",
+  "ids": {
+   "publicado_em": "2026-12-31 20:00",
+   "ig_media": "17922686439487990",
+   "ig_story": "18153310141718348",
+   "fb_110901733778456": "110901733778456_1874066994724913",
+   "fb_430641700123072": "430641700123072_122226530078482996"
+  }
  },
  {
   "data": "2026-12-28",
@@ -1113,34 +1120,34 @@
   "nota": "Remarcado: não saiu em 25/12 (aprovação da ação pendente)"
  },
  {
-  "data": "backlog-2026-12-14",
+  "data": "2027-01-03",
   "hora": "20:00",
   "modelo": "CHÁCARA E SÍTIO",
   "pauta": "Bomba d'água, freezer e poço no sol",
   "foto": "fotos/041.jpg",
-  "status": "backlog",
+  "status": "aguardando_aprovacao",
   "canais": "IG feed+story, FB 2 páginas via Windsor",
-  "nota": "Não publicado (sem aprovação na data); pasta posts/backlog/"
+  "nota": "Do backlog de dezembro"
  },
  {
-  "data": "backlog-2026-12-15",
+  "data": "2027-01-04",
   "hora": "20:00",
   "modelo": "FAÇA A CONTA",
   "pauta": "Conta de R$ 800? Parcela a partir de R$ 381,50",
   "foto": "fotos/058.jpg",
-  "status": "backlog",
+  "status": "aguardando_aprovacao",
   "canais": "IG feed+story, FB 2 páginas via Windsor",
-  "nota": "Não publicado (sem aprovação na data); pasta posts/backlog/"
+  "nota": "Do backlog de dezembro"
  },
  {
-  "data": "backlog-2026-12-16",
+  "data": "2027-01-05",
   "hora": "20:00",
   "modelo": "CARRO ELÉTRICO",
   "pauta": "Vai de carro elétrico? Abastece com o sol",
   "foto": "fotos/132.jpg",
-  "status": "backlog",
+  "status": "aguardando_aprovacao",
   "canais": "IG feed+story, FB 2 páginas via Windsor",
-  "nota": "Não publicado (sem aprovação na data); pasta posts/backlog/"
+  "nota": "Do backlog de dezembro"
  },
  {
   "data": "backlog-2026-12-17",
