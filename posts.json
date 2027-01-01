@@ -1113,11 +1113,18 @@
   "modelo": "ENQUETE",
   "pauta": "E você, já tem energia solar? Comenta 1, 2 ou 3",
   "foto": "fotos/101.jpg",
-  "status": "aprovado",
+  "status": "publicado",
   "canais": "IG feed+story, FB 2 páginas via Windsor",
   "aprovado_em": "2026-12-23 (Maicon: \"Aprovado, pode postar\")",
   "agendamento": "trig_013CtB1rVDknzkGGvScTgwM5",
-  "nota": "Remarcado: não saiu em 25/12 (aprovação da ação pendente)"
+  "nota": "Remarcado: não saiu em 25/12 (aprovação da ação pendente)",
+  "ids": {
+   "publicado_em": "2027-01-01 20:00",
+   "ig_media": "18234222268350203",
+   "ig_story": "18122949191115296",
+   "fb_110901733778456": "110901733778456_1875409707923975",
+   "fb_430641700123072": "430641700123072_122226670484482996"
+  }
  },
  {
   "data": "2027-01-03",
